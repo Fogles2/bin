@@ -1,0 +1,748 @@
+/* Custom Styles to complement Bootstrap & Tailwind */
+:root {
+    --primary: #10b981;
+    --primary-dark: #059669;
+    --primary-light: #34d399;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Logo */
+.logo-img {
+    height: 4rem;
+    transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+}
+
+/* Hero Gradient */
+.hero-gradient {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    position: relative;
+}
+
+.dark .hero-gradient {
+    background: linear-gradient(135deg, #059669 0%, #047857 100%);
+}
+
+.hero-pattern {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.min-vh-50 {
+    min-height: 50vh;
+}
+
+/* Badge Card Hover Effect */
+.badge-card {
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.badge-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Dark Mode Styles */
+.dark {
+    color-scheme: dark;
+}
+
+.dark .navbar {
+    background-color: #111827 !important;
+    border-color: #374151 !important;
+}
+
+.dark .nav-link {
+    color: #d1d5db !important;
+}
+
+.dark .nav-link:hover {
+    color: #10b981 !important;
+}
+
+.dark .card {
+    background-color: #1f2937 !important;
+    color: #f9fafb !important;
+}
+
+.dark .text-muted {
+    color: #9ca3af !important;
+}
+
+.dark .bg-light {
+    background-color: #1f2937 !important;
+}
+
+/* Theme Toggle */
+.theme-icon {
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-out;
+}
+
+.animate-slide-up {
+    animation: fadeIn 1s ease-out 0.2s backwards;
+}
+
+/* Hover Effects */
+.hover:shadow-xl:hover {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.hover:shadow-2xl:hover {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.hover:scale-105:hover {
+    transform: scale(1.05);
+}
+
+.hover:text-primary:hover {
+    color: var(--primary) !important;
+}
+
+/* Card Hover Effects */
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Backdrop Blur */
+.backdrop-blur {
+    backdrop-filter: blur(10px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.dark ::-webkit-scrollbar-track {
+    background: #1f2937;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #10b981;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #059669;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .display-2 {
+        font-size: 2.5rem;
+    }
+    
+    .display-3 {
+        font-size: 2rem;
+    }
+    
+    .display-4 {
+        font-size: 1.75rem;
+    }
+}
+/* Custom Styles to complement Bootstrap & Tailwind */
+
+:root {
+
+    --primary: #10b981;
+
+    --primary-dark: #059669;
+
+    --primary-light: #34d399;
+
+}
+
+body {
+
+    font-family: 'Inter', sans-serif;
+
+}
+
+/* Logo */
+
+.logo-img {
+
+    height: 4rem;
+
+    transition: transform 0.3s ease;
+
+}
+
+.logo-img:hover {
+
+    transform: scale(1.05);
+
+}
+
+/* Navbar Fixes */
+
+.navbar {
+
+    z-index: 1050;
+
+}
+
+.navbar-toggler {
+
+    padding: 0.5rem 0.75rem;
+
+    font-size: 1.25rem;
+
+    line-height: 1;
+
+    border: 1px solid transparent;
+
+    border-radius: 0.375rem;
+
+    transition: box-shadow 0.15s ease-in-out;
+
+}
+
+.navbar-toggler:focus {
+
+    box-shadow: none;
+
+    outline: 2px solid #10b981;
+
+    outline-offset: 2px;
+
+}
+
+.navbar-collapse {
+
+    z-index: 1040;
+
+}
+
+/* Fix mobile menu */
+
+@media (max-width: 991.98px) {
+
+    .navbar-collapse {
+
+        background: white;
+
+        padding: 1rem;
+
+        border-radius: 0.5rem;
+
+        margin-top: 1rem;
+
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+
+    }
+
+    
+
+    .dark .navbar-collapse {
+
+        background: #1f2937;
+
+    }
+
+    
+
+    .navbar-nav {
+
+        width: 100%;
+
+    }
+
+    
+
+    .nav-item {
+
+        width: 100%;
+
+    }
+
+    
+
+    .nav-link {
+
+        width: 100%;
+
+        border-radius: 0.375rem;
+
+        transition: all 0.2s;
+
+    }
+
+    
+
+    .nav-link:hover {
+
+        background-color: #f3f4f6;
+
+    }
+
+    
+
+    .dark .nav-link:hover {
+
+        background-color: #374151;
+
+    }
+
+    
+
+    .theme-toggle {
+
+        width: 100% !important;
+
+        max-width: 200px;
+
+        margin: 0.5rem auto;
+
+        display: block !important;
+
+    }
+
+}
+
+/* Theme Toggle Button */
+
+.theme-toggle {
+
+    transition: all 0.3s ease;
+
+    border: 2px solid #e5e7eb;
+
+}
+
+.dark .theme-toggle {
+
+    border-color: #4b5563;
+
+}
+
+.theme-toggle:hover {
+
+    background-color: #10b981 !important;
+
+    border-color: #10b981 !important;
+
+    transform: rotate(20deg);
+
+}
+
+.theme-toggle:hover .theme-icon {
+
+    color: white;
+
+}
+
+.theme-toggle:focus {
+
+    box-shadow: 0 0 0 0.25rem rgba(16, 185, 129, 0.25);
+
+}
+
+/* Hero Gradient */
+
+.hero-gradient {
+
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+
+    position: relative;
+
+}
+
+.dark .hero-gradient {
+
+    background: linear-gradient(135deg, #059669 0%, #047857 100%);
+
+}
+
+.hero-pattern {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    right: 0;
+
+    bottom: 0;
+
+    background-image: 
+
+        radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+
+        radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+
+    pointer-events: none;
+
+}
+
+.min-vh-50 {
+
+    min-height: 50vh;
+
+}
+
+/* Badge Card Hover Effect */
+
+.badge-card {
+
+    backdrop-filter: blur(10px);
+
+    transition: all 0.3s ease;
+
+}
+
+.badge-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+/* Dark Mode Styles */
+
+.dark {
+
+    color-scheme: dark;
+
+}
+
+.dark .navbar {
+
+    background-color: #111827 !important;
+
+    border-color: #374151 !important;
+
+}
+
+.dark .nav-link {
+
+    color: #d1d5db !important;
+
+}
+
+.dark .nav-link:hover {
+
+    color: #10b981 !important;
+
+}
+
+.dark .card {
+
+    background-color: #1f2937 !important;
+
+    color: #f9fafb !important;
+
+    border-color: #374151;
+
+}
+
+.dark .text-muted {
+
+    color: #9ca3af !important;
+
+}
+
+.dark .bg-light {
+
+    background-color: #1f2937 !important;
+
+}
+
+.dark .form-control,
+
+.dark .form-select {
+
+    background-color: #374151;
+
+    border-color: #4b5563;
+
+    color: #f9fafb;
+
+}
+
+.dark .form-control:focus,
+
+.dark .form-select:focus {
+
+    background-color: #374151;
+
+    border-color: #10b981;
+
+    color: #f9fafb;
+
+}
+
+/* Animations */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+.animate-fade-in {
+
+    animation: fadeIn 0.8s ease-out;
+
+}
+
+.animate-slide-up {
+
+    animation: fadeIn 1s ease-out 0.2s backwards;
+
+}
+
+/* Hover Effects */
+
+.hover:shadow-xl:hover {
+
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+}
+
+.hover:shadow-2xl:hover {
+
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+
+}
+
+.hover:scale-105:hover {
+
+    transform: scale(1.05);
+
+}
+
+.hover:text-primary:hover {
+
+    color: var(--primary) !important;
+
+}
+
+/* Card Hover Effects */
+
+.card {
+
+    transition: all 0.3s ease;
+
+}
+
+.card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+/* Backdrop Blur */
+
+.backdrop-blur {
+
+    backdrop-filter: blur(10px);
+
+}
+
+/* Custom Scrollbar */
+
+::-webkit-scrollbar {
+
+    width: 10px;
+
+}
+
+::-webkit-scrollbar-track {
+
+    background: #f1f1f1;
+
+}
+
+.dark ::-webkit-scrollbar-track {
+
+    background: #1f2937;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #10b981;
+
+    border-radius: 5px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #059669;
+
+}
+
+/* Bootstrap Overrides */
+
+.btn-primary {
+
+    background-color: #10b981;
+
+    border-color: #10b981;
+
+}
+
+.btn-primary:hover,
+
+.btn-primary:focus {
+
+    background-color: #059669;
+
+    border-color: #059669;
+
+}
+
+.btn-outline-primary {
+
+    color: #10b981;
+
+    border-color: #10b981;
+
+}
+
+.btn-outline-primary:hover,
+
+.btn-outline-primary:focus {
+
+    background-color: #10b981;
+
+    border-color: #10b981;
+
+    color: white;
+
+}
+
+.text-primary {
+
+    color: #10b981 !important;
+
+}
+
+.bg-primary {
+
+    background-color: #10b981 !important;
+
+}
+
+.border-primary {
+
+    border-color: #10b981 !important;
+
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .display-2 {
+
+        font-size: 2.5rem;
+
+    }
+
+    
+
+    .display-3 {
+
+        font-size: 2rem;
+
+    }
+
+    
+
+    .display-4 {
+
+        font-size: 1.75rem;
+
+    }
+
+    
+
+    .logo-img {
+
+        height: 3rem;
+
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .display-2 {
+
+        font-size: 2rem;
+
+    }
+
+    
+
+    .display-3 {
+
+        font-size: 1.75rem;
+
+    }
+
+    
+
+    .display-4 {
+
+        font-size: 1.5rem;
+
+    }
+
+}
